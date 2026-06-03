@@ -14,6 +14,10 @@
   "license": "MIT",
   "main": "lib/exit.js",
   "types": "lib/exit.d.ts",
+  "files": [
+    "lib",
+    "LICENSE-MIT"
+  ],
   "engines": {
     "node": ">= 10"
   },
